@@ -1,0 +1,13 @@
+tipo:Hidrogeno:17000:14.0
+tipo:Extra:12000:15.0
+tipo:Corriente:9000:35.0
+tipo:Diesel:10000:25.0
+surtidor:Fabio:Hidrogeno:0.0:Extra:0.0:Corriente:0.0:Diesel:0.0
+surtidor:Santiago:Hidrogeno:0.0:Extra:0.0:Corriente:0.0:Diesel:0.0
+surtidor:Oscar:Hidrogeno:0.0:Extra:0.0:Corriente:0.0:Diesel:0.0
+surtidor:Santiago:Hidrogeno:0.0:Extra:0.0:Corriente:0.0:Diesel:0.0
+empleado:Santiago:0
+empleado:Felipe:0
+empleado:Fabio:0
+empleado:David:0
+empleado:Oscar:0
